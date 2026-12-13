@@ -28,7 +28,7 @@ Rather than writing monolithic, wordy prompts from scratch, this framework provi
 ---
 
 ## Design Philosophy: Workflow-Centric Architecture
-When building agents for regulated environments, the intention is not to design prompts around abstract "AI Personas" acting autonomously. AI should not independently make quality decisions unless specifically validated, controlled, and approved for that intended use. 
+When building agents for regulated environments, the intention is not to design prompts around abstract "AI Personas" acting autonomously. AI should not independently make quality decisions unless specifically validated, controlled, and approved for that intended use.
 
 Instead, designs follow human workflows. The semantic primitives in this repository treat the AI agent as a collaborator that assists the user, but is not responsible for quality decisions.
 
@@ -42,6 +42,12 @@ Rather than authoring complete instruction sets from scratch, this framework can
 flowchart LR
     A[Semantic Primitives] --> B[LLM Expansion] --> C[Compiled Instruction Set] --> D[Target Agent]
 ```
+
+---
+
+## Applied: Instructions Included
+
+[Instructions Included](https://instructions-included.streamlit.app/) puts this framework to work: it turns a plain-language description of an agent, plus a target platform (Claude, ChatGPT, Copilot, or Gemini), into a governed build package assembled from these primitives.
 
 ---
 
