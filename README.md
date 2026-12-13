@@ -20,10 +20,12 @@ This framework is not intended to define:
 ---
 
 ## Why Semantic Primitives?
-Some no-code AI agent builders impose limits on system instruction size. Even where explicit limits do not exist, longer instruction sets can make it more difficult for models to balance multiple instructions within their available context.
-Designing instruction sets that are concise, modular, and semantically rich can therefore be advantageous when building AI agents for QMS workflows.
 
-Rather than writing monolithic, wordy prompts from scratch, this framework provides a standardized vocabulary of semantic primitives. A semantic primitive captures a governance behavior in a compact, reusable form that serves as a behavioral anchor during instruction design. When provided to an LLM alongside workflow-specific operational requirements, these primitives can be expanded into concise instruction sets without repeatedly encoding common governance behaviors.
+Most people building agents in regulated environments know the behaviors they need: do not invent facts, do not bridge gaps in the evidence, stop where your authority stops. What they do not have is a way to write instructions that reliably produce those behaviors.
+
+A semantic primitive names one of those behaviors as a concept. Writing an agent instruction set, or a skill, then becomes a matter of selecting the concepts the workflow needs and expanding them. A behavior that is hard to specify from a blank page, preventing an agent from filling gaps with plausible invention, for example, becomes straightforward once the concept exists to be expanded.
+
+Rather than writing monolithic, wordy prompts from scratch, this framework provides a standardized vocabulary of semantic primitives. Each one captures a governance behavior in a compact, reusable form, defined once in the registry and expanded the same way everywhere it is used.
 
 ---
 
