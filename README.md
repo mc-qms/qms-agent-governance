@@ -40,9 +40,9 @@ flowchart LR
 
 ---
 
-## Applied: Instructions Included
+## Applied: Primitives at Work
 
-[Instructions Included](https://instructions-included.streamlit.app/) puts this framework to work: it turns a plain-language description of an agent, plus a target platform (Claude, ChatGPT, Copilot, or Gemini), into a governed build package assembled from these primitives.
+[Primitives at Work](https://primitives-at-work.streamlit.app/) is the showcase for this framework: the semantic primitives at work, expanded into agent designs.
 
 ---
 
