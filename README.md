@@ -29,32 +29,23 @@ Rather than writing monolithic, wordy prompts from scratch, this framework provi
 
 ---
 
-## The Compilation Pipeline
-
-Rather than authoring complete instruction sets from scratch, this framework can be used as a compilation pipeline. Semantic primitives are selected based on the intended workflow, then expanded by an LLM into an organization-specific instruction set.
-
-```mermaid
-flowchart LR
-    A[Semantic Primitives] --> B[LLM Expansion] --> C[Compiled Instruction Set] --> D[Target Agent]
-```
-
----
-
 ## Applied: Primitives at Work
 
 [Primitives at Work](https://primitives-at-work.streamlit.app/) is the showcase for this framework: the semantic primitives at work, expanded into agent designs.
 
 ---
 
-## Repository Structure
+## The Registry
 
-### [Semantic Primitives](./sp.md)
-The primitive behavioral vocabulary used by developers or compiler LLMs during instruction assembly. These compact semantic building blocks serve as design-time anchors for constructing complete agent instruction sets rather than being inserted directly into an agent's runtime system instructions. The primitives are organized across five operational domains:
+The framework is a single file: [sp.md](./sp.md), the registry of semantic primitives. It holds the behavioral vocabulary, each concept defined once, organized across five operational domains:
+
 * Identity & Scope
 * Knowledge & Boundaries
 * Reasoning & Logic & Integrity
 * Workflow Execution
 * Documentation & Compliance
+
+The file is written to be used directly. Paste it into an AI chat and it briefs the model on how to work with the concepts: expanding them for your industry or, when asked, into instruction sets and skills.
 
 ---
 
