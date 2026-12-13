@@ -7,14 +7,14 @@ Large Language Models (LLMs) are probabilistic systems capable of generating pla
 
 Rather than focusing only on final outputs, this framework provides concepts for defining the behavioral boundaries of an agent: what evidence it is permitted to use, when it must halt operations, and what actions are prohibited.
 
-> **Core Philosophy:** This framework assumes the AI agent serves as a workflow assistant, not a decision-maker. It is intended to constrain the agent to drafting, checking, and assembling work that a qualified human reviews and owns, while preserving human accountability for quality decisions and controlled records.
+> **Core Philosophy:** This framework assumes the AI agent serves as a workflow assistant, not a decision-maker. It is intended to constrain the agent to drafting, checking, and assembling work that a qualified human reviews and owns, while preserving human accountability for quality decisions and controlled records. Designs therefore follow the human workflow the agent assists, rather than inventing an autonomous persona for it.
 
 This framework is not intended to define:
 * Autonomous quality decisions
-* Product or lot disposition
-* Inspection or test result interpretation
-* Release authorization
-* Replacement of Quality Assurance or Compliance Officer responsibilities
+* Acceptance or rejection of products, materials, or completed work
+* Interpretation of inspection, test, or examination results
+* Release authorization for products, records, or deliverables
+* Replacement of the accountable quality or compliance role
 * Validated AI system requirements
 
 ---
@@ -26,13 +26,6 @@ Most people building agents in regulated environments know the behaviors they ne
 A semantic primitive names one of those behaviors as a concept. Writing an agent instruction set, or a skill, then becomes a matter of selecting the concepts the workflow needs and expanding them. A behavior that is hard to specify from a blank page, preventing an agent from filling gaps with plausible invention, for example, becomes straightforward once the concept exists to be expanded.
 
 Rather than writing monolithic, wordy prompts from scratch, this framework provides a standardized vocabulary of semantic primitives. Each one captures a governance behavior in a compact, reusable form, defined once in the registry and expanded the same way everywhere it is used.
-
----
-
-## Design Philosophy: Workflow-Centric Architecture
-When building agents for regulated environments, the intention is not to design prompts around abstract "AI Personas" acting autonomously. AI should not independently make quality decisions unless specifically validated, controlled, and approved for that intended use.
-
-Instead, designs follow human workflows. The semantic primitives in this repository treat the AI agent as a collaborator that assists the user, but is not responsible for quality decisions.
 
 ---
 
