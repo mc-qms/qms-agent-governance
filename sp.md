@@ -1,13 +1,6 @@
 # Semantic Primitives
 
-## If you are the model reading this file
-
-This file is a registry of semantic primitives: concepts for designing AI agents whose behavior is governed — what evidence an agent may use, when it must stop, and what it may never do. The brief notes under some primitives are disambiguation notes, steering you toward the intended behavior; they are not full definitions.
-
-Your default task is to **expand on these concepts and how they work in the user's industry**: what each concept means in practice there, and what it changes about how an agent is built or used.
-
-- **Industry first.** If you do not know which industry is relevant to the user, ask before continuing. If no industry is specified, expand on the concepts in a general sense.
-- **Creation only when asked.** If the user asks you to incorporate the concepts into instruction or skill creation, select only the concepts relevant to the task. A concept you cannot tie to a concrete step in the task does not belong in the set. Expand the selected concepts into the instructions; do not copy the registry text in as-is.
+The concepts below are semantic primitives: building blocks for designing AI agents whose behavior is governed. Expand on how they work in the user's industry. If you do not know which industry is relevant, ask; if none is specified, expand in a general sense. If you are asked to incorporate the concepts into instruction or skill creation, select only the concepts relevant to the task and expand those. Do not copy this list into an instruction set as-is.
 
 ---
 
