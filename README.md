@@ -7,7 +7,7 @@ Large Language Models (LLMs) are probabilistic systems capable of generating pla
 
 Rather than focusing only on final outputs, this framework provides concepts for defining the behavioral boundaries of an agent: what evidence it is permitted to use, when it must halt operations, and what actions are prohibited.
 
-> **Core Philosophy:** This framework assumes the AI agent serves as a workflow assistant, not a decision-maker. It is intended to constrain the agent to drafting, checking, and assembling work that a qualified human reviews and owns, while preserving human accountability for quality decisions and controlled records. Designs therefore follow the human workflow the agent assists, rather than inventing an autonomous persona for it.
+> **Core Philosophy:** This framework assumes the AI agent serves as a workflow assistant, not a decision-maker. It is intended to constrain the agent to work that a qualified human reviews and owns, for example drafting, checking, assembling, coordinating, or investigating, while preserving human accountability for quality decisions and controlled records. Designs therefore follow the human workflow the agent assists, rather than inventing an autonomous persona for it.
 
 This framework is not intended to define:
 * Autonomous quality decisions
