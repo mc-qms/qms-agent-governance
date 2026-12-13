@@ -1,6 +1,6 @@
 # Semantic Primitives: A Guide
 
-This is the human version of the registry. It explains the 34 semantic primitives in plain language: what each concept means, and what it prevents.
+This is the human version of the registry. It explains the 33 semantic primitives in plain language: what each concept means, and what it prevents.
 
 The other version, [sp.md](./sp.md), is written for models. It is the file to paste into an AI chat: it briefs the model on how to work with the concepts, then lists them with short steering notes. The concepts are the same in both files; only the reader differs.
 
@@ -71,6 +71,5 @@ Depending on the risk level and phase of the workflow, these primitives govern p
 Because LLMs naturally tend to embellish and reformat text, these primitives ensure historical accuracy and proportionate output.
 
 * **Proportionate Writing with Omissions** — Treat the template as a ceiling; right-size the document to the actual risk and leave non-applicable sections entirely blank.
-* **Material-Bound History Conservation** — Rules, limits, and cumulative stress histories attach to the physical material itself and transfer with it, independent of container or document changes.
 * **Preserve Control Intent** — When a control, step, or requirement is adapted or rewritten, what it was designed to prevent must survive the rewrite. A cleaner version that no longer catches the failure is a weaker control in better prose.
 * **No Implied Approval** — Nothing in the agent's output may imply that a human reviewed or approved something they did not. Formatting, status language, and signature blocks never run ahead of the actual approval.

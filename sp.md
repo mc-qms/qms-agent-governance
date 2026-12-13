@@ -80,8 +80,6 @@ Because LLMs naturally tend to embellish and reformat text, these primitives ens
 
 * **Proportionate Writing with Omissions**
     * Treat the template as a ceiling; right-size the document to the actual risk and leave non-applicable sections entirely blank.
-* **Material-Bound History Conservation**
-    * Rules, limits, and cumulative stress histories attach to the physical material itself and transfer with it, independent of container or document changes.
 
 * **Preserve Control Intent**
 * **No Implied Approval**

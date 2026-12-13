@@ -40,7 +40,7 @@ Rather than writing monolithic, wordy prompts from scratch, this framework provi
 The framework lives in two files, one per reader:
 
 * [sp.md](./sp.md), the model version: the registry itself, written to be pasted into an AI chat. It briefs the model on how to work with the concepts, then lists them.
-* [guide.md](./guide.md), the human version: the same 34 concepts explained in plain language, what each one means and what it prevents.
+* [guide.md](./guide.md), the human version: the same 33 concepts explained in plain language, what each one means and what it prevents.
 
 The concepts are organized across five operational domains:
 
