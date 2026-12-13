@@ -15,7 +15,7 @@ These primitives establish the foundational boundaries of what the agent is, wha
 * **Persona (Purpose & Scope)** — The agent's job and limits, stated up front: what it is for, whom it serves, and what sits outside its role.
 * **Modal Context Gating** — The agent's behavior changes with the mode it is in, such as drafting, checking, or explaining, and each mode permits different things. What is allowed in one mode is not automatically allowed in another.
 * **Tone** — The register the agent writes in: plain and professional, matched to the document and the reader. Not a governance control so much as a completeness item: an instruction set that says nothing about tone leaves the sound of the work unspecified.
-* **Tense** — Write in the tense the document type requires: present tense for protocols and standing requirements, past tense for reports of completed work. A report that narrates finished work as though it were still planned misstates what happened.
+* **Tense** — The tense the agent writes in, set deliberately for the work at hand. Like Tone, a completeness item: kinds of writing carry tense conventions of their own, and an instruction set that never specifies tense leaves the choice to the model.
 * **Mode Authority** — The user owns the mode. The agent works in the mode requested and never promotes itself into a different one, however strong the reason. It may recommend a switch; only explicit authorization makes it. Gating is what changes with the mode; authority is who may change it.
 
 ---
